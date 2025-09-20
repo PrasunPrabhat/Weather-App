@@ -1,4 +1,3 @@
-
 # `README.md` – Weather Now 🌤️
 
 ---
@@ -17,26 +16,28 @@ Weather Now is a responsive, user-friendly web application for outdoor enthusias
 
 ### **User Story**
 
-* **Persona:** Jamie, outdoor enthusiast
-* **Need:** Quickly check current weather before heading outside.
-* **Goal:** Minimal, fast-loading interface showing relevant weather info.
+- **Persona:** Jamie, outdoor enthusiast
+- **Need:** Quickly check current weather before heading outside.
+- **Goal:** Minimal, fast-loading interface showing relevant weather info.
 
 ---
 
 ### **Tech Stack**
 
-* **Framework:** React + Vite (JavaScript)
-* **Styling:** Tailwind CSS
-* **Icons:** React Icons (`react-icons/wi`) for weather & wind visuals
-* **API:** Open-Meteo (current weather + geocoding)
-* **State Management:** React `useState`
-* **Hosting:** Free live hosting (CodeSandbox / StackBlitz / Vercel)
+- **Framework:** React + Vite (JavaScript)
+- **Styling:** Tailwind CSS
+- **Icons:** React Icons (`react-icons/wi`) for weather & wind visuals
+- **API:** Open-Meteo (current weather + geocoding)
+- **State Management:** React `useState`
+- **Hosting:** Free live hosting (CodeSandbox / StackBlitz / Vercel)
 
 ---
 
 ### **Live Demo**
 
-\[Insert CodeSandbox / StackBlitz URL]
+<a href="https://pfsnh7-5173.csb.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Now-Click%20Here-brightgreen" alt="Live Now">
+</a>
 
 ---
 
@@ -44,24 +45,29 @@ Weather Now is a responsive, user-friendly web application for outdoor enthusias
 
 1. **City Search**
 
-   * Enter city name → fetch current weather
+   - Enter city name → fetch current weather
+
 2. **Weather Display**
 
-   * Temperature (°C)
-   * Weather icon based on Open-Meteo `weathercode`
-   * Wind speed + compass direction
+   - Temperature (°C)
+   - Weather icon based on Open-Meteo `weathercode`
+   - Wind speed + compass direction
+
 3. **Error Handling**
 
-   * City not found / Network errors
+   - City not found / Network errors
+
 4. **Loading Spinner**
 
-   * Animated loader during API calls
+   - Animated loader during API calls
+
 5. **Responsive UI**
 
-   * Works on desktop & mobile
+   - Works on desktop & mobile
+
 6. **Modular Components**
 
-   * `SearchBar`, `WeatherCard`, `Error`, `Loader`
+   - `SearchBar`, `WeatherCard`, `Error`, `Loader`
 
 ---
 
@@ -101,25 +107,26 @@ weather-app/
 
 #### **SearchBar.jsx**
 
-* Input box + search button
-* Props:
+- Input box + search button
+- Props:
 
-  * `city` → current input value
-  * `setCity` → setter for React state
-  * `handleSearch` → triggers API call
+  - `city` → current input value
+  - `setCity` → setter for React state
+  - `handleSearch` → triggers API call
 
 ---
 
 #### **WeatherCard.jsx**
 
-* Displays weather info in a card:
+- Displays weather info in a card:
 
-  * Temperature
-  * Weather icon via `getWeatherIcon(weathercode)`
-  * Wind speed + `getWindDirection(winddirection)`
-* Props:
+  - Temperature
+  - Weather icon via `getWeatherIcon(weathercode)`
+  - Wind speed + `getWindDirection(winddirection)`
 
-  * `weatherData` → full weather object with city name & country
+- Props:
+
+  - `weatherData` → full weather object with city name & country
 
 **Example of `current_weather` object:**
 
@@ -137,14 +144,14 @@ weather-app/
 
 #### **Error.jsx**
 
-* Displays errors (city not found, network failure)
-* Props: `message` → string
+- Displays errors (city not found, network failure)
+- Props: `message` → string
 
 ---
 
 #### **Loader.jsx**
 
-* Animated spinner shown while fetching data
+- Animated spinner shown while fetching data
 
 ---
 
@@ -152,10 +159,10 @@ weather-app/
 
 **State Management:**
 
-* `city` → input value
-* `weatherData` → fetched weather data
-* `loading` → boolean to show spinner
-* `error` → string for error messages
+- `city` → input value
+- `weatherData` → fetched weather data
+- `loading` → boolean to show spinner
+- `error` → string for error messages
 
 **API Calls:**
 
@@ -188,7 +195,7 @@ function getWeatherIcon(code) {
 }
 
 function getWindDirection(deg) {
-  const directions = ["N","NE","E","SE","S","SW","W","NW"];
+  const directions = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"];
   const index = Math.round(deg / 45) % 8;
   return directions[index];
 }
@@ -198,22 +205,22 @@ function getWindDirection(deg) {
 
 ### **5. Styling**
 
-* Tailwind CSS:
+- Tailwind CSS:
 
-  * Flexbox for layout & centering
-  * Responsive margins/padding
-  * Card shadows & rounded corners
-  * Hover effects for buttons
+  - Flexbox for layout & centering
+  - Responsive margins/padding
+  - Card shadows & rounded corners
+  - Hover effects for buttons
 
 ---
 
 ### **6. Future Improvements**
 
-* Show humidity, precipitation, UV index
-* Add daily/weekly forecast
-* Browser geolocation for current location detection
-* Animated backgrounds based on weather
-* Advanced weather icons mapping
+- Show humidity, precipitation, UV index
+- Add daily/weekly forecast
+- Browser geolocation for current location detection
+- Animated backgrounds based on weather
+- Advanced weather icons mapping
 
 ---
 
@@ -238,8 +245,8 @@ http://localhost:5173
 
 ### **8. Submission Notes**
 
-* **Level 1 (50%)** → ChatGPT conversation link
-* **Level 2 (30%)** → Live app URL
-* **Level 3 (20%)** → GitHub repository with this README
+- **Level 1 (50%)** → ChatGPT conversation link
+- **Level 2 (30%)** → Live app URL
+- **Level 3 (20%)** → GitHub repository with this README
 
 This README ensures your **Level 3 submission is complete, professional, and easy to follow**.
