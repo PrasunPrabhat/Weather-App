@@ -35,7 +35,7 @@ Weather Now is a responsive, user-friendly web application for outdoor enthusias
 
 ### **Live Demo**
 
-<a href="https://pfsnh7-5173.csb.app/" target="_blank">
+<a href="https://weather-app-one-phi-64.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Live%20Now-Click%20Here-brightgreen" alt="Live Now">
 </a>
 

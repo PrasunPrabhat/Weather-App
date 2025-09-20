@@ -1,4 +1,3 @@
----
 
 # `NOTES.md` – Weather Now 🌤️
 
